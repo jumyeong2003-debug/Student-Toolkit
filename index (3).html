@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interaction Lab</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <div class="glow glow1"></div>
+  <div class="glow glow2"></div>
+  <div class="glow glow3"></div>
+
+  <main class="container">
+
+    <header>
+      <div class="tag">✦ CREATIVE CODING / WEEK 13</div>
+      <h1>INTERACTION<br>LAB<span>.</span></h1>
+      <p class="subtitle">
+        작은 움직임에서 시작되는 새로운 경험.
+      </p>
+      <div class="header-line"></div>
+    </header>
+
+    <div class="grid">
+
+      <section class="card">
+        <span class="number">01 / CLICK EVENT</span>
+        <h2 id="hello">안녕하세요!</h2>
+
+        <div class="buttons">
+          <button onclick="change()">클릭 ↗</button>
+          <button id="btn">클릭 2 ↗</button>
+        </div>
+
+        <p id="event" class="event-text">
+          오늘의 수업 내용은 이벤트! ↗
+        </p>
+      </section>
+
+      <section class="card">
+        <span class="number">02 / LIVE INPUT</span>
+        <h2>입력값 자동 출력</h2>
+        <input id="nameInput" placeholder="이름을 입력하세요">
+        <p id="result" class="result">
+          당신의 이름을 기다리고 있어요.
+        </p>
+      </section>
+
+      <section class="card">
+        <span class="number">03 / TEXT COUNTER</span>
+        <h2>글자 수 계산기</h2>
+
+        <textarea
+          rows="5"
+          placeholder="자기소개를 해주세요."
+          id="myText"></textarea>
+
+        <div class="progress">
+          <div id="progressBar"></div>
+        </div>
+
+        <p id="count" class="result">0글자 / 30글자</p>
+      </section>
+
+      <section class="card">
+        <span class="number">04 / KEYBOARD EVENT</span>
+        <h2>엔터키 입력 이벤트</h2>
+
+        <input
+          type="text"
+          placeholder="할 일을 입력하고 Enter ↵"
+          id="enterInput">
+
+        <p id="enterResult" class="result">
+          입력을 기다리는 중...
+        </p>
+      </section>
+
+      <section class="card">
+        <span class="number">05 / CHECKBOX</span>
+        <h2>체크박스 활용</h2>
+
+        <label class="option">
+          <input type="checkbox" id="agree">
+          동의합니다.
+        </label>
+
+        <p id="agreeResult" class="result">
+          동의하지 않았습니다.
+        </p>
+      </section>
+
+      <section class="card">
+        <span class="number">06 / RADIO BUTTON</span>
+        <h2>라디오 버튼 활용</h2>
+
+        <div class="radio-group">
+
+          <label class="option">
+            <input type="radio" name="speed" value="250">
+            느리게
+          </label>
+
+          <label class="option">
+            <input type="radio" name="speed" value="300" checked>
+            보통
+          </label>
+
+          <label class="option">
+            <input type="radio" name="speed" value="350">
+            빠르게
+          </label>
+
+        </div>
+
+        <p id="radioResult" class="result">분당 300자</p>
+      </section>
+
+      <section class="card wide">
+        <span class="number">07 / SELECT OPTION</span>
+        <h2>발표 속도</h2>
+
+        <select id="speed">
+          <option value="250">느리게</option>
+          <option value="300" selected>보통</option>
+          <option value="350">빠르게</option>
+        </select>
+
+        <p id="selectResult" class="result">분당 300자</p>
+      </section>
+
+    </div>
+
+    <footer>
+      <p>DESIGNED BY LEE JU MYEONG</p>
+      <span>2026 · INTERACTION DESIGN STUDY</span>
+    </footer>
+
+  </main>
+
+  <script src="./script.js"></script>
+
+</body>
+</html>
